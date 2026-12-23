@@ -1,6 +1,6 @@
 {
  "https://e2zstore.com/category/playstation/psn-india/": {
-  "in_stock": true,
+  "in_stock": null,
   "title": "PSN INDIA (IND) - e2zSTORE"
  },
  "https://gamekart.in/product-category/gift-cards/playstation-gift-cards/": {
@@ -471,6 +471,10 @@
   "in_stock": null,
   "title": "How to Buy and Redeem a PSN Gift Card in India (Step by Step)"
  },
+ "https://www.simplygaming.in/blogs/guides/how-to-buy-redeem-psn-gift-card-india?_pos=23&_sid=ff072c43f&_ss=r": {
+  "in_stock": null,
+  "title": "How to Buy and Redeem a PSN Gift Card in India (Step by Step)"
+ },
  "https://www.simplygaming.in/blogs/guides/how-to-buy-redeem-psn-gift-card-india?_pos=23&_sid=ffb7fb526&_ss=r": {
   "in_stock": null,
   "title": "How to Buy and Redeem a PSN Gift Card in India (Step by Step)"
@@ -544,6 +548,10 @@
   "title": "Buy \u20b91,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
  "https://www.simplygaming.in/products/psn-gift-card-1000-inr-india?_pos=1&_sid=fd9a7e87a&_ss=r": {
+  "in_stock": true,
+  "title": "Buy \u20b91,000 PSN Gift Card India (UPI) | Simply Gaming"
+ },
+ "https://www.simplygaming.in/products/psn-gift-card-1000-inr-india?_pos=1&_sid=ff072c43f&_ss=r": {
   "in_stock": true,
   "title": "Buy \u20b91,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
@@ -863,6 +871,10 @@
   "in_stock": true,
   "title": "Buy \u20b92,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
+ "https://www.simplygaming.in/products/psn-gift-card-2000-inr-india?_pos=2&_sid=ff072c43f&_ss=r": {
+  "in_stock": true,
+  "title": "Buy \u20b92,000 PSN Gift Card India (UPI) | Simply Gaming"
+ },
  "https://www.simplygaming.in/products/psn-gift-card-2000-inr-india?_pos=20&_sid=2e23a6807&_ss=r": {
   "in_stock": false,
   "title": "Buy \u20b92,000 PSN Gift Card India (UPI) | Simply Gaming"
@@ -1147,6 +1159,10 @@
   "in_stock": true,
   "title": "Buy \u20b93,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
+ "https://www.simplygaming.in/products/psn-gift-card-3000-inr-india?_pos=3&_sid=ff072c43f&_ss=r": {
+  "in_stock": true,
+  "title": "Buy \u20b93,000 PSN Gift Card India (UPI) | Simply Gaming"
+ },
  "https://www.simplygaming.in/products/psn-gift-card-3000-inr-india?_pos=4&_sid=089c5e84a&_ss=r": {
   "in_stock": true,
   "title": "Buy \u20b93,000 PSN Gift Card India (UPI) | Simply Gaming"
@@ -1419,6 +1435,10 @@
   "in_stock": true,
   "title": "Buy \u20b94,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
+ "https://www.simplygaming.in/products/psn-gift-card-4000-inr-india?_pos=4&_sid=ff072c43f&_ss=r": {
+  "in_stock": true,
+  "title": "Buy \u20b94,000 PSN Gift Card India (UPI) | Simply Gaming"
+ },
  "https://www.simplygaming.in/products/psn-gift-card-4000-inr-india?_pos=5&_sid=089c5e84a&_ss=r": {
   "in_stock": true,
   "title": "Buy \u20b94,000 PSN Gift Card India (UPI) | Simply Gaming"
@@ -1684,6 +1704,10 @@
   "title": "Buy \u20b95,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
  "https://www.simplygaming.in/products/psn-gift-card-5000-inr-india?_pos=20&_sid=7ffc8a1a5&_ss=r": {
+  "in_stock": false,
+  "title": "Buy \u20b95,000 PSN Gift Card India (UPI) | Simply Gaming"
+ },
+ "https://www.simplygaming.in/products/psn-gift-card-5000-inr-india?_pos=22&_sid=ff072c43f&_ss=r": {
   "in_stock": false,
   "title": "Buy \u20b95,000 PSN Gift Card India (UPI) | Simply Gaming"
  },
