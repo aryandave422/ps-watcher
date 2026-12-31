@@ -1,6 +1,6 @@
 {
  "https://e2zstore.com/category/playstation/psn-india/": {
-  "in_stock": true,
+  "in_stock": null,
   "title": "PSN INDIA (IND) - e2zSTORE"
  },
  "https://gamekart.in/product-category/gift-cards/playstation-gift-cards/": {
@@ -24,7 +24,7 @@
   "title": "\u20b91000 PSN Gift Card India \u2013 Instant Email Code | Gamekart"
  },
  "https://gamekart.in/product/psn-gift-card-2000/": {
-  "in_stock": true,
+  "in_stock": false,
   "title": "\u20b92000 PSN Gift Card India \u2013 Instant Email Code | Gamekart"
  },
  "https://gamekart.in/product/psn-gift-card-2000/?add-to-cart=19&quantity=1": {
@@ -32,7 +32,7 @@
   "title": "\u20b92000 PSN Gift Card India \u2013 Instant Email Code | Gamekart"
  },
  "https://gamekart.in/product/psn-gift-card-3000/": {
-  "in_stock": false,
+  "in_stock": true,
   "title": "\u20b93000 PSN Gift Card India \u2013 Instant Email Code | Gamekart"
  },
  "https://gamekart.in/product/psn-gift-card-3000/?add-to-cart=21&quantity=1": {
@@ -40,7 +40,7 @@
   "title": "\u20b93000 PSN Gift Card India \u2013 Instant Email Code | Gamekart"
  },
  "https://gamekart.in/product/psn-gift-card-4000/": {
-  "in_stock": true,
+  "in_stock": false,
   "title": "\u20b94000 PSN Gift Card India \u2013 Instant Email Code | Gamekart"
  },
  "https://gamekart.in/product/psn-gift-card-4000/?add-to-cart=23&quantity=1": {
@@ -104,11 +104,11 @@
   "title": "PlayStation Gift Card India (\u20b91000\u2013\u20b99000) | SGC"
  },
  "https://sheenugamecenter.com/product/playstation-wallet-top-up-inr-670/?attribute_pa_amount=rs-3000": {
-  "in_stock": true,
+  "in_stock": false,
   "title": "PlayStation Gift Card India (\u20b91000\u2013\u20b99000) | SGC"
  },
  "https://sheenugamecenter.com/product/playstation-wallet-top-up-inr-670/?attribute_pa_amount=rs-3000&variation_id=16280&add-to-cart=773": {
-  "in_stock": true,
+  "in_stock": false,
   "title": "PlayStation Gift Card India (\u20b91000\u2013\u20b99000) | SGC"
  },
  "https://www.flipkart.com/search?q=playstation+gift+card+india&augment=false": {
@@ -292,6 +292,10 @@
   "title": "How to Buy and Redeem a PSN Gift Card in India (Step by Step)"
  },
  "https://www.simplygaming.in/blogs/guides/how-to-buy-redeem-psn-gift-card-india?_pos=23&_sid=5894b977f&_ss=r": {
+  "in_stock": null,
+  "title": "How to Buy and Redeem a PSN Gift Card in India (Step by Step)"
+ },
+ "https://www.simplygaming.in/blogs/guides/how-to-buy-redeem-psn-gift-card-india?_pos=23&_sid=58aa56f3f&_ss=r": {
   "in_stock": null,
   "title": "How to Buy and Redeem a PSN Gift Card in India (Step by Step)"
  },
